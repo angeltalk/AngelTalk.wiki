@@ -26,3 +26,7 @@ Project Console: https://console.firebase.google.com/project/angeltalk-app-a26d8
 Hosting URL: https://angeltalk-app-a26d8.firebaseapp.com
 
 Function URL (redirectApp): https://us-central1-angeltalk-app-a26d8.cloudfunctions.net/redirectApp
+
+* 소스 수정 & 반영방법 
+
+firebase node.js 앱을 수정하고 firebase deploy 명령어 수행
